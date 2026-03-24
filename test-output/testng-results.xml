@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-17T11:36:04 IST" name="DemoWebShopSuite" finished-at="2026-03-17T11:36:24 IST" duration-ms="20670">
+    <groups>
+    </groups>
+    <test started-at="2026-03-17T11:36:04 IST" name="FullFlowTest" finished-at="2026-03-17T11:36:24 IST" duration-ms="20670">
+      <class name="tests.FullFlowTest">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:03 IST" name="setupReport" finished-at="2026-03-17T11:36:04 IST" duration-ms="359" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupReport -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:04 IST" name="setup" finished-at="2026-03-17T11:36:12 IST" duration-ms="8276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="startTest(org.testng.ITestResult)[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:12 IST" name="startTest" finished-at="2026-03-17T11:36:12 IST" duration-ms="8" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=FullFlowTest.TC01_registerUser()[pri:0, instance:tests.FullFlowTest@7dcf94f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method signature="TC01_registerUser()[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:12 IST" name="TC01_registerUser" finished-at="2026-03-17T11:36:14 IST" duration-ms="2288" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC01_registerUser -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:14 IST" name="captureResult" finished-at="2026-03-17T11:36:14 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC01_registerUser status=SUCCESS method=FullFlowTest.TC01_registerUser()[pri:0, instance:tests.FullFlowTest@7dcf94f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="TC02_selectProduct()[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:14 IST" name="TC02_selectProduct" finished-at="2026-03-17T11:36:17 IST" depends-on-methods="tests.FullFlowTest.TC01_registerUser" duration-ms="2370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC02_selectProduct -->
+        <test-method is-config="true" signature="startTest(org.testng.ITestResult)[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:14 IST" name="startTest" finished-at="2026-03-17T11:36:14 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=FullFlowTest.TC02_selectProduct()[pri:0, instance:tests.FullFlowTest@7dcf94f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:17 IST" name="captureResult" finished-at="2026-03-17T11:36:17 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC02_selectProduct status=SUCCESS method=FullFlowTest.TC02_selectProduct()[pri:0, instance:tests.FullFlowTest@7dcf94f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="TC03_goToCart()[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:17 IST" name="TC03_goToCart" finished-at="2026-03-17T11:36:18 IST" depends-on-methods="tests.FullFlowTest.TC02_selectProduct" duration-ms="813" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC03_goToCart -->
+        <test-method is-config="true" signature="startTest(org.testng.ITestResult)[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:17 IST" name="startTest" finished-at="2026-03-17T11:36:17 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=FullFlowTest.TC03_goToCart()[pri:0, instance:tests.FullFlowTest@7dcf94f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:18 IST" name="captureResult" finished-at="2026-03-17T11:36:18 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC03_goToCart status=SUCCESS method=FullFlowTest.TC03_goToCart()[pri:0, instance:tests.FullFlowTest@7dcf94f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="TC04_fillBilling()[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:18 IST" name="TC04_fillBilling" finished-at="2026-03-17T11:36:19 IST" depends-on-methods="tests.FullFlowTest.TC03_goToCart" duration-ms="1661" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC04_fillBilling -->
+        <test-method is-config="true" signature="startTest(org.testng.ITestResult)[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:18 IST" name="startTest" finished-at="2026-03-17T11:36:18 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=FullFlowTest.TC04_fillBilling()[pri:0, instance:tests.FullFlowTest@7dcf94f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method is-config="true" signature="startTest(org.testng.ITestResult)[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:19 IST" name="startTest" finished-at="2026-03-17T11:36:19 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=FullFlowTest.TC05_fillShipping()[pri:0, instance:tests.FullFlowTest@7dcf94f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:19 IST" name="captureResult" finished-at="2026-03-17T11:36:19 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC04_fillBilling status=SUCCESS method=FullFlowTest.TC04_fillBilling()[pri:0, instance:tests.FullFlowTest@7dcf94f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="TC05_fillShipping()[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:19 IST" name="TC05_fillShipping" finished-at="2026-03-17T11:36:20 IST" depends-on-methods="tests.FullFlowTest.TC04_fillBilling" duration-ms="1155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC05_fillShipping -->
+        <test-method signature="TC06_selectShippingMethod()[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:20 IST" name="TC06_selectShippingMethod" finished-at="2026-03-17T11:36:21 IST" depends-on-methods="tests.FullFlowTest.TC05_fillShipping" duration-ms="709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC06_selectShippingMethod -->
+        <test-method is-config="true" signature="startTest(org.testng.ITestResult)[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:20 IST" name="startTest" finished-at="2026-03-17T11:36:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=FullFlowTest.TC06_selectShippingMethod()[pri:0, instance:tests.FullFlowTest@7dcf94f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:20 IST" name="captureResult" finished-at="2026-03-17T11:36:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC05_fillShipping status=SUCCESS method=FullFlowTest.TC05_fillShipping()[pri:0, instance:tests.FullFlowTest@7dcf94f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:21 IST" name="captureResult" finished-at="2026-03-17T11:36:21 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC06_selectShippingMethod status=SUCCESS method=FullFlowTest.TC06_selectShippingMethod()[pri:0, instance:tests.FullFlowTest@7dcf94f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="TC07_makePayment()[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:21 IST" name="TC07_makePayment" finished-at="2026-03-17T11:36:22 IST" depends-on-methods="tests.FullFlowTest.TC06_selectShippingMethod" duration-ms="974" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC07_makePayment -->
+        <test-method is-config="true" signature="startTest(org.testng.ITestResult)[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:21 IST" name="startTest" finished-at="2026-03-17T11:36:21 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=FullFlowTest.TC07_makePayment()[pri:0, instance:tests.FullFlowTest@7dcf94f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method signature="TC08_confirmOrder()[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:22 IST" name="TC08_confirmOrder" finished-at="2026-03-17T11:36:24 IST" depends-on-methods="tests.FullFlowTest.TC07_makePayment" duration-ms="2166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC08_confirmOrder -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:22 IST" name="captureResult" finished-at="2026-03-17T11:36:22 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC07_makePayment status=SUCCESS method=FullFlowTest.TC07_makePayment()[pri:0, instance:tests.FullFlowTest@7dcf94f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method is-config="true" signature="startTest(org.testng.ITestResult)[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:22 IST" name="startTest" finished-at="2026-03-17T11:36:22 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=FullFlowTest.TC08_confirmOrder()[pri:0, instance:tests.FullFlowTest@7dcf94f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:24 IST" name="captureResult" finished-at="2026-03-17T11:36:24 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC08_confirmOrder status=SUCCESS method=FullFlowTest.TC08_confirmOrder()[pri:0, instance:tests.FullFlowTest@7dcf94f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method signature="TC09_verifySuccess()[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:24 IST" name="TC09_verifySuccess" finished-at="2026-03-17T11:36:24 IST" depends-on-methods="tests.FullFlowTest.TC08_confirmOrder" duration-ms="199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC09_verifySuccess -->
+        <test-method is-config="true" signature="startTest(org.testng.ITestResult)[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:24 IST" name="startTest" finished-at="2026-03-17T11:36:24 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=FullFlowTest.TC09_verifySuccess()[pri:0, instance:tests.FullFlowTest@7dcf94f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method is-config="true" signature="captureResult(org.testng.ITestResult)[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:24 IST" name="captureResult" finished-at="2026-03-17T11:36:24 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC09_verifySuccess status=SUCCESS method=FullFlowTest.TC09_verifySuccess()[pri:0, instance:tests.FullFlowTest@7dcf94f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureResult -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:24 IST" name="closeBrowser" finished-at="2026-03-17T11:36:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="tearDownReport()[pri:0, instance:tests.FullFlowTest@7dcf94f8]" started-at="2026-03-17T11:36:24 IST" name="tearDownReport" finished-at="2026-03-17T11:36:25 IST" duration-ms="262" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownReport -->
+      </class> <!-- tests.FullFlowTest -->
+    </test> <!-- FullFlowTest -->
+  </suite> <!-- DemoWebShopSuite -->
+</testng-results>

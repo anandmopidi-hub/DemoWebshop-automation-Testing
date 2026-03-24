@@ -1,0 +1,10 @@
+<suite name="DemoWebShopSuite">
+   <test name="FullFlowTest">
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+       <classes>
+           <class name="tests.FullFlowTest"/>
+       </classes>
+   </test>
+</suite>

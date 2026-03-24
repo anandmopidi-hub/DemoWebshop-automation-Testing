@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [DemoWebShopSuite]">
+  <listeners>
+    <listener class-name="listeners.TestListener"/>
+  </listeners>
+  <test thread-count="5" name="FullFlowTest(failed)">
+    <classes>
+      <class name="tests.FullFlowTest">
+        <methods>
+          <include name="setup"/>
+          <include name="TC05_fillShipping"/>
+          <include name="setupReport"/>
+          <include name="closeBrowser"/>
+          <include name="TC03_goToCart"/>
+          <include name="TC06_selectShippingMethod"/>
+          <include name="TC01_registerUser"/>
+          <include name="TC02_selectProduct"/>
+          <include name="TC09_verifySuccess"/>
+          <include name="TC08_confirmOrder"/>
+          <include name="TC07_makePayment"/>
+          <include name="TC04_fillBilling"/>
+          <include name="startTest"/>
+          <include name="captureResult"/>
+          <include name="tearDownReport"/>
+        </methods>
+      </class> <!-- tests.FullFlowTest -->
+    </classes>
+  </test> <!-- FullFlowTest(failed) -->
+</suite> <!-- Failed suite [DemoWebShopSuite] -->

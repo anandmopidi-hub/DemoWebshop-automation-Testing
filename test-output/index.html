@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-DemoWebShopSuite" class="navigator-link">
+              <span class="suite-name border-passed">DemoWebShopSuite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-DemoWebShopSuite" class="navigator-link ">
+                    <span>C:\Users\Anand_Mopidi\eclipse-workspace\DemoSiteReportsFramwork\testing.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-DemoWebShopSuite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-DemoWebShopSuite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-DemoWebShopSuite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-DemoWebShopSuite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-DemoWebShopSuite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-DemoWebShopSuite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">9 methods,   9 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-DemoWebShopSuite" class="hide-methods passed suite-DemoWebShopSuite"> (hide)</a> <!-- hide-methods passed suite-DemoWebShopSuite -->
+                      <a href="#" panel-name="suite-DemoWebShopSuite" class="show-methods passed suite-DemoWebShopSuite"> (show)</a> <!-- show-methods passed suite-DemoWebShopSuite -->
+                    </span>
+                    <div class="method-list-content passed suite-DemoWebShopSuite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-DemoWebShopSuite" title="tests.FullFlowTest" class="method navigator-link" hash-for-method="TC01_registerUser">TC01_registerUser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-DemoWebShopSuite" title="tests.FullFlowTest" class="method navigator-link" hash-for-method="TC02_selectProduct">TC02_selectProduct</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-DemoWebShopSuite" title="tests.FullFlowTest" class="method navigator-link" hash-for-method="TC03_goToCart">TC03_goToCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-DemoWebShopSuite" title="tests.FullFlowTest" class="method navigator-link" hash-for-method="TC04_fillBilling">TC04_fillBilling</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-DemoWebShopSuite" title="tests.FullFlowTest" class="method navigator-link" hash-for-method="TC05_fillShipping">TC05_fillShipping</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-DemoWebShopSuite" title="tests.FullFlowTest" class="method navigator-link" hash-for-method="TC06_selectShippingMethod">TC06_selectShippingMethod</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-DemoWebShopSuite" title="tests.FullFlowTest" class="method navigator-link" hash-for-method="TC07_makePayment">TC07_makePayment</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-DemoWebShopSuite" title="tests.FullFlowTest" class="method navigator-link" hash-for-method="TC08_confirmOrder">TC08_confirmOrder</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-DemoWebShopSuite" title="tests.FullFlowTest" class="method navigator-link" hash-for-method="TC09_verifySuccess">TC09_verifySuccess</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-DemoWebShopSuite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-DemoWebShopSuite" class="panel DemoWebShopSuite">
+          <div class="suite-DemoWebShopSuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.FullFlowTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC01_registerUser">
+                  </a> <!-- TC01_registerUser -->
+                  <span class="method-name">TC01_registerUser</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC02_selectProduct">
+                  </a> <!-- TC02_selectProduct -->
+                  <span class="method-name">TC02_selectProduct</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC03_goToCart">
+                  </a> <!-- TC03_goToCart -->
+                  <span class="method-name">TC03_goToCart</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC04_fillBilling">
+                  </a> <!-- TC04_fillBilling -->
+                  <span class="method-name">TC04_fillBilling</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC05_fillShipping">
+                  </a> <!-- TC05_fillShipping -->
+                  <span class="method-name">TC05_fillShipping</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC06_selectShippingMethod">
+                  </a> <!-- TC06_selectShippingMethod -->
+                  <span class="method-name">TC06_selectShippingMethod</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC07_makePayment">
+                  </a> <!-- TC07_makePayment -->
+                  <span class="method-name">TC07_makePayment</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC08_confirmOrder">
+                  </a> <!-- TC08_confirmOrder -->
+                  <span class="method-name">TC08_confirmOrder</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC09_verifySuccess">
+                  </a> <!-- TC09_verifySuccess -->
+                  <span class="method-name">TC09_verifySuccess</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-DemoWebShopSuite-class-passed -->
+        </div> <!-- panel DemoWebShopSuite -->
+        <div panel-name="test-xml-DemoWebShopSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\Anand_Mopidi\eclipse-workspace\DemoSiteReportsFramwork\testing.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;DemoWebShopSuite&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;listeners.TestListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;FullFlowTest&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.FullFlowTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- FullFlowTest --&gt;
+&lt;/suite&gt; &lt;!-- DemoWebShopSuite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-DemoWebShopSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for DemoWebShopSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">FullFlowTest (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-DemoWebShopSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for DemoWebShopSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-DemoWebShopSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for DemoWebShopSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_DemoWebShopSuite');
+function tableData_DemoWebShopSuite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(9);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'TC02_selectProduct')
+data.setCell(0, 2, 'tests.FullFlowTest')
+data.setCell(0, 3, 2370);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'TC01_registerUser')
+data.setCell(1, 2, 'tests.FullFlowTest')
+data.setCell(1, 3, 2288);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'TC08_confirmOrder')
+data.setCell(2, 2, 'tests.FullFlowTest')
+data.setCell(2, 3, 2166);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'TC04_fillBilling')
+data.setCell(3, 2, 'tests.FullFlowTest')
+data.setCell(3, 3, 1661);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'TC05_fillShipping')
+data.setCell(4, 2, 'tests.FullFlowTest')
+data.setCell(4, 3, 1155);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'TC07_makePayment')
+data.setCell(5, 2, 'tests.FullFlowTest')
+data.setCell(5, 3, 974);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'TC03_goToCart')
+data.setCell(6, 2, 'tests.FullFlowTest')
+data.setCell(6, 3, 813);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'TC06_selectShippingMethod')
+data.setCell(7, 2, 'tests.FullFlowTest')
+data.setCell(7, 3, 709);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'TC09_verifySuccess')
+data.setCell(8, 2, 'tests.FullFlowTest')
+data.setCell(8, 3, 199);
+window.suiteTableData['DemoWebShopSuite']= { tableData: data, tableDiv: 'times-div-DemoWebShopSuite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 12 seconds</span>
+              <div id="times-div-DemoWebShopSuite">
+              </div> <!-- times-div-DemoWebShopSuite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-DemoWebShopSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for DemoWebShopSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-DemoWebShopSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-DemoWebShopSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.FullFlowTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">setupReport</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">376 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">startTest([TestResult name={null} status=CREATED method=FullFlowTest.TC01_registerUser()[pri:0, instance:tests...)</span>
+                <span class="method-start">8664 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC01_registerUser</span>
+                <span class="method-start">8673 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResult([TestResult name=TC01_registerUser status=SUCCESS method=FullFlowTest.TC01_registerUser()[pri:0, ins...)</span>
+                <span class="method-start">10963 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC02_selectProduct</span>
+                <span class="method-start">10968 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">startTest([TestResult name={null} status=CREATED method=FullFlowTest.TC02_selectProduct()[pri:0, instance:test...)</span>
+                <span class="method-start">10968 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResult([TestResult name=TC02_selectProduct status=SUCCESS method=FullFlowTest.TC02_selectProduct()[pri:0, i...)</span>
+                <span class="method-start">13340 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC03_goToCart</span>
+                <span class="method-start">13341 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">startTest([TestResult name={null} status=CREATED method=FullFlowTest.TC03_goToCart()[pri:0, instance:tests.Ful...)</span>
+                <span class="method-start">13341 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResult([TestResult name=TC03_goToCart status=SUCCESS method=FullFlowTest.TC03_goToCart()[pri:0, instance:te...)</span>
+                <span class="method-start">14155 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startTest([TestResult name={null} status=CREATED method=FullFlowTest.TC04_fillBilling()[pri:0, instance:tests....)</span>
+                <span class="method-start">14156 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC04_fillBilling</span>
+                <span class="method-start">14156 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">startTest([TestResult name={null} status=CREATED method=FullFlowTest.TC05_fillShipping()[pri:0, instance:tests...)</span>
+                <span class="method-start">15817 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResult([TestResult name=TC04_fillBilling status=SUCCESS method=FullFlowTest.TC04_fillBilling()[pri:0, insta...)</span>
+                <span class="method-start">15817 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC05_fillShipping</span>
+                <span class="method-start">15820 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResult([TestResult name=TC05_fillShipping status=SUCCESS method=FullFlowTest.TC05_fillShipping()[pri:0, ins...)</span>
+                <span class="method-start">16975 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC06_selectShippingMethod</span>
+                <span class="method-start">16975 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">startTest([TestResult name={null} status=CREATED method=FullFlowTest.TC06_selectShippingMethod()[pri:0, instan...)</span>
+                <span class="method-start">16975 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResult([TestResult name=TC06_selectShippingMethod status=SUCCESS method=FullFlowTest.TC06_selectShippingMet...)</span>
+                <span class="method-start">17684 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC07_makePayment</span>
+                <span class="method-start">17686 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">startTest([TestResult name={null} status=CREATED method=FullFlowTest.TC07_makePayment()[pri:0, instance:tests....)</span>
+                <span class="method-start">17686 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">startTest([TestResult name={null} status=CREATED method=FullFlowTest.TC08_confirmOrder()[pri:0, instance:tests...)</span>
+                <span class="method-start">18660 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResult([TestResult name=TC07_makePayment status=SUCCESS method=FullFlowTest.TC07_makePayment()[pri:0, insta...)</span>
+                <span class="method-start">18660 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">TC08_confirmOrder</span>
+                <span class="method-start">18660 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResult([TestResult name=TC08_confirmOrder status=SUCCESS method=FullFlowTest.TC08_confirmOrder()[pri:0, ins...)</span>
+                <span class="method-start">20828 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startTest([TestResult name={null} status=CREATED method=FullFlowTest.TC09_verifySuccess()[pri:0, instance:test...)</span>
+                <span class="method-start">20829 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC09_verifySuccess</span>
+                <span class="method-start">20829 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureResult([TestResult name=TC09_verifySuccess status=SUCCESS method=FullFlowTest.TC09_verifySuccess()[pri:0, i...)</span>
+                <span class="method-start">21029 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">21029 ms</span>
+              </div> <!-- configuration-class after -->
+              <div class="configuration-suite after">
+                <span class="method-name">tearDownReport</span>
+                <span class="method-start">21043 ms</span>
+              </div> <!-- configuration-suite after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
